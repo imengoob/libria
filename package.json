@@ -1,0 +1,26 @@
+{
+  "name": "libria-mern",
+  "version": "2.0.0",
+  "description": "Libria - librairie en ligne de livres numériques (MERN)",
+  "main": "server.js",
+  "scripts": {
+    "back": "nodemon server.js",
+    "front": "cd client && npm run dev",
+    "start": "concurrently \"npm run back\" \"npm run front\"",
+    "seed": "node seed.js",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "concurrently": "^10.0.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.12.3",
+    "nodemon": "^3.1.14"
+  }
+}
